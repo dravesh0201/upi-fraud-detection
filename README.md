@@ -91,3 +91,20 @@ Author
 Dravesh Paunikar
 
 GitHub: https://github.com/dravesh0201
+
+## Project Screenshots
+
+### Login Page
+![Login](screenshots/login.png)
+
+### Admin Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Fraud Detection Page
+![Fraud Detection](screenshots/fraud_detection.png)
+
+### Fraud Detection Result
+![Fraud Result](screenshots/fraud_result.png)
+
+### Transaction History
+![Transaction History](screenshots/transaction_history.png)
