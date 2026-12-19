@@ -95,16 +95,16 @@ GitHub: https://github.com/dravesh0201
 ## Project Screenshots
 
 ### Login Page
-![Login](screenshots/login.png)
+![Login](screenshot/login.png)
 
 ### Admin Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshot/dashboard.png)
 
 ### Fraud Detection Page
-![Fraud Detection](screenshots/fraud_detection.png)
+![Fraud Detection](screenshot/fraud_detection.png)
 
 ### Fraud Detection Result
-![Fraud Result](screenshots/fraud_result.png)
+![Fraud Result](screenshot/fraud_result.png)
 
-### Transaction History
-![Transaction History](screenshots/transaction_history.png)
+### Transaction Result
+![Transaction Result](screenshot/transaction_result.png)
