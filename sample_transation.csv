@@ -1,0 +1,4 @@
+Amount,Merchant_Category,Transaction_Type,Location,Device_Type,UPI_Channel,Hour,Day_of_Week,Historical_Avg_Amount,Failed_Attempts
+1500,Shopping,Merchant,Nagpur,Android,UPI App A,23,6,300,3
+250,Food,P2P,Pune,Android,UPI App B,14,2,500,0
+5000,Travel,Merchant,Mumbai,iOS,UPI App C,2,5,1000,2
